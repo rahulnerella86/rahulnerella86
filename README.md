@@ -8,3 +8,4 @@ Electronics student at VIT Vellore (2028 batch), working across the hardware-sof
 - FPGA-based control systems and robotics
 - IoT and biomedical device prototyping
 
+resume - https://rahulnerella-resume.vercel.app/
